@@ -1,0 +1,15 @@
+{
+    "total_images": 665,
+    "images_with_detections": 662,
+    "total_detections": 1791,
+    "avg_detections_per_image": 2.693233082706767,
+    "detection_rate": 99.54887218045113,
+    "avg_inference_time_ms": 42.13427385889498,
+    "avg_fps": 23.733647418463573,
+    "min_inference_time_ms": 19.06418800354004,
+    "max_inference_time_ms": 2507.66658782959,
+    "avg_confidence": 0.6745170804124382,
+    "min_confidence": 0.30055999755859375,
+    "max_confidence": 0.9659666419029236,
+    "std_confidence": 0.18531016024931954
+}

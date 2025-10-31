@@ -1,0 +1,16 @@
+# pothole_dataset.yaml
+
+# Define the root path to your data directory
+path: ./data 
+
+# Define the image folders
+# YOLO will automatically find 'labels' next to 'images'
+train: images
+val: images
+
+# --- Class Info ---
+# Number of classes
+nc: 1
+
+# Class names
+names: ['pothole']

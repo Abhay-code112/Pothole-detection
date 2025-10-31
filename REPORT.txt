@@ -1,0 +1,46 @@
+Pothole Detector Model Report
+1. Model Summary 
+This model successfully implemented a real-time system for detecting potholes in road imagery. The system is built on the advanced YOLOv12-Nano (YOLOv12n) object detection framework, which offers a superior balance of detection accuracy and speed, making it suitable for practical, real-world deployment.
+
+2. Dataset and Model Details 
+The model was specialized for the task using a focused, single-class dataset.
+
+Component	Detail
+Model Architecture	YOLOv12n (Nano Variant)
+Trained Weights	runs/detect/yolov12n_pothole_detector5/weights/best.pt
+Dataset Source	Kaggle Pothole Dataset
+Dataset Size	665 images
+Classes Detected	1 (Pothole)
+Key Model Feature	Attention-Centric Design (A 
+2
+  and R-ELAN) for efficiency.
+
+3. Usage and Execution 💻
+The system can process images, videos, and live webcam feeds using the run_detector.py script.
+
+A. File Structure
+The project directory (LAB 6) is organized as follows:
+
+data/: Contains the Kaggle dataset images and YOLO format labels.
+
+runs/: Stores the final trained model (best.pt) and all inference outputs.
+
+input_video.mp4: Example video source for testing.
+
+pothole_dataset.yaml: Configuration for the dataset paths and classes.
+
+train_yolov12.py: Script used for model training.
+
+B. Configuration & Running
+The input source is controlled by a variable in the detection script:
+
+Input Setting	Value	Output
+Video Processing	"input_video.mp4"	Saves output to pothole_detection_result.mp4
+Live Webcam	"0"	Real-time detection display (No save)
+Image Processing	"input_image.png"	Saves result to the runs/ directory
+
+To run the detector:
+
+Bash
+
+python run_detector.py

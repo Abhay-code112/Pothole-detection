@@ -1,0 +1,36 @@
+============================================================
+YOLOv12 POTHOLE DETECTION - COMPREHENSIVE REPORT
+============================================================
+
+MODEL INFORMATION
+------------------------------------------------------------
+Model Path: runs/detect/yolov12n_pothole_detector4/weights/best.pt
+Architecture: YOLOv12 (Ultralytics)
+Task: Object Detection (Pothole)
+Classes: 1 (pothole)
+
+PERFORMANCE STATISTICS
+------------------------------------------------------------
+Total Images Tested: 665
+Images with Detections: 662
+Detection Rate: 99.5%
+Total Detections: 1791
+Avg Detections per Image: 2.69
+
+SPEED METRICS
+------------------------------------------------------------
+Average Inference Time: 42.13 ms
+Average FPS: 23.73
+Min Inference Time: 19.06 ms
+Max Inference Time: 2507.67 ms
+
+CONFIDENCE METRICS
+------------------------------------------------------------
+Average Confidence: 0.675
+Min Confidence: 0.301
+Max Confidence: 0.966
+Std Deviation: 0.185
+
+============================================================
+END OF REPORT
+============================================================
